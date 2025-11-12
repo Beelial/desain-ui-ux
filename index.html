@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Form Berita</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>Form Berita</h1>
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Admin</a></li>
+      <li><a href="#">Kelola Masjid</a></li>
+      </ul>
+  </nav>
+  <div id="masjid">
+    <label for="Masjid">Nama Masjid</label>
+    <input type="text" name="Masjid">
+  </div>
+  
+  <div id="judul">
+    <label for="Judul Berita">Judul Berita</label>
+    <input type="text" name="Judul Berita">
+  </div>
+  
+  <div id="isi">
+    <label for="">Isi Berita</label>
+    <textarea name="berita" cols="30" rows="10"></textarea>
+  </div>
+  
+  <div id="penulis">
+    <label for="Penulis">Penulis</label>
+    <input type="text" name="Penulis">
+  </div>
+  
+  <div id="tanggal">
+    <label for="Tanggal">Tanggal Terbit</label>
+    <input type="date" name="Tanggal">
+  </div>
+  
+<div id="status">
+  <label for="Status Berita">Status Berita</label>
+  <label for="draft"><input type="radio">Draft</label>
+  <label for="submit"><input type="radio">Submit</label>
+  <label for="review"><input type="radio">Review</label>
+  <label for="reject"><input type="radio">Reject</label>
+  <label for="approve"><input type="radio">Approve</label>
+</div>
+<div id="button">
+  <button>Submit</button>
+  <button>Update</button>
+  <button>Hapus</button>
+</div>
+</body>
+</html>
